@@ -20,15 +20,15 @@
 
 | 代表实践 | 内容与边界 | 入口 |
 |---|---|---|
-| **算法奇境** | 当前2.0审查版已有Pages交互预览；V1兼容入口跳转至当前版，旧产物按标签保留 | [当前体验](https://yangwei251003.github.io/algorithm-wonderland/) · [源码](https://github.com/yangwei251003/algorithm-wonderland) |
+| **算法奇境** | 2.0 审查版集中提供交互体验、源码与制作说明 | [当前体验](https://yangwei251003.github.io/algorithm-wonderland/) · [源码](https://github.com/yangwei251003/algorithm-wonderland) |
 | **纸上有数** | 剪纸结构与几何实验，含作品保存和纸样导出 | [仓库](https://github.com/yangwei251003/zhishang-youshu) |
 | **余烬灯塔** | MIT上游改编的中文塔防与简化微电网预算；不是工程电网仿真 | [直接游玩](https://yangwei251003.github.io/last-beacon-complete/) · [源码与归属](https://github.com/yangwei251003/last-beacon-complete) |
 | **巡点** | STM32与ESP协作巡检研究原型，硬件和实际场景验证范围另列 | [源码与复现说明](https://github.com/yangwei251003/active-inspection) |
 
-以下按用途列出 115 个公开项目仓库（2026 年 12 月 16 日核对，不含本页仓库）；同项目历史分支放回原仓，私有资料与未完成来源核对的安装包不作为公开作品。其余本地项目仍在迁移，目录会持续补齐。
+以下按用途列出 108 个公开项目仓库（2026 年 12 月 16 日核对，不含本页仓库）；同项目历史分支放回原仓，私有资料与未完成来源核对的安装包不作为公开作品。其余本地项目仍在迁移，目录会持续补齐。
 
 <details>
-<summary><strong>Skill、插件与适配 · 37 个仓库</strong></summary>
+<summary><strong>Skill、插件与适配 · 33 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
@@ -36,7 +36,7 @@
 | `ai-super-image-art-director` | AI美术流程Skill：53风格标签检索、提示词构建、QA状态与PNG导出，附真实离线合成演示；生图依赖宿主工具。 | [源码](https://github.com/yangwei251003/ai-super-image-art-director) · [网页 / 导览](https://yangwei251003.github.io/ai-super-image-art-director/) |
 | `asset-reverse-engineer-skill` | 素材结构化拆解工作流Skill，保留证据、来源与重建边界。 | [源码](https://github.com/yangwei251003/asset-reverse-engineer-skill) |
 | `batch-file-processor` | 批量文件处理工作流Skill，范围预览、转换工具选择与执行后复核。 | [源码](https://github.com/yangwei251003/batch-file-processor) |
-| `cli-anything-local` | CLI工具发现与构建的定制入口Skill，不捆绑第三方软件。 | [源码](https://github.com/yangwei251003/cli-anything-local) |
+| `yangwei-skills` | 四个独立技能，包含 CLI、REA 本机入口与职映两套开发工作流。 | [合集](https://github.com/yangwei251003/yangwei-skills) · [CLI](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/cli-anything-local) · [REA](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/rea-local) · [建站流程](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/zhiying-site-builder) · [开发状态机](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/zhiying-webdev) |
 | `codex-computer-operator` | Codex 电脑操作入口：能力检查、状态核对与操作验证的本地 Skill。 | [源码](https://github.com/yangwei251003/codex-computer-operator) |
 | `codex-web-skill-adapters` | 面向 Codex 的 MotionSites 建站与服装交互模板适配，含 Windows 兼容性修正和上游安装示例。 | [源码](https://github.com/yangwei251003/codex-web-skill-adapters) · [网页 / 导览](https://yangwei251003.github.io/codex-web-skill-adapters/) |
 | `competition-form-autofill` | 比赛材料填写工作流Skill，依赖宿主文档能力，不捆绑个人报名资料。 | [源码](https://github.com/yangwei251003/competition-form-autofill) |
@@ -54,10 +54,8 @@
 | `omnimodal-prompt-architect-skill` | 多模态提示词设计与检查工作流Skill，附完整本地参考。 | [源码](https://github.com/yangwei251003/omnimodal-prompt-architect-skill) |
 | `on-demand-tools` | Windows配置开关与恢复记录工具，附可移植Skill和隔离示例。 | [源码](https://github.com/yangwei251003/on-demand-tools) |
 | `plainspoken-undercurrent` | 中文叙事修订Skill与零依赖表层文本分析器，保留事实和创作边界。 | [源码](https://github.com/yangwei251003/plainspoken-undercurrent) |
-| `rea-local` | REA发布程序取证分析的定制入口Skill，保留官方能力与授权边界。 | [源码](https://github.com/yangwei251003/rea-local) |
 | `resumecraft-skill` | 职业材料工作流与本地Word排版，附虚构示例及完整Python/Node源码。 | [源码](https://github.com/yangwei251003/resumecraft-skill) |
 | `rural-revitalization-analysis` | 乡村振兴统计分析备忘Skill，字段约定与历史方法记录。 | [源码](https://github.com/yangwei251003/rural-revitalization-analysis) |
-| `skill-orchestration-brain` | WorkBuddy历史技能分类与编排工作流，按当前宿主核实能力。 | [源码](https://github.com/yangwei251003/skill-orchestration-brain) |
 | `vibe-product-director-skill` | 产品开发导演工作流，保全2.0至2.2版本、打包安装工具与原有校验。 | [源码](https://github.com/yangwei251003/vibe-product-director-skill) |
 | `video-creation-director` | 统一视频创作 Skill：真实素材、字体与动效、模板研究、抖音解析和有证据的验收；附 Remotion 横竖屏示例 | [源码](https://github.com/yangwei251003/video-creation-director) · [网页 / 导览](https://yangwei251003.github.io/video-creation-director/) |
 | `video-link-reader` | 视频证据读取Skill与Python分析器，附原创视频和真实抽帧OCR演示。 | [源码](https://github.com/yangwei251003/video-link-reader) |
@@ -67,8 +65,6 @@
 | `windows-font-audit` | Windows 字体审计与清理辅助：只读报告、受控预览与备份验证。 | [源码](https://github.com/yangwei251003/windows-font-audit) |
 | `xiaozhixixi-dev-guardian` | 小智析析定制开发守门插件：调研与工具映射预检、阶段证据记录、Progress交接；含可运行合成CLI演示。 | [源码](https://github.com/yangwei251003/xiaozhixixi-dev-guardian) · [网页 / 导览](https://yangwei251003.github.io/xiaozhixixi-dev-guardian/) |
 | `yuanbao-search-skill` | Codex skill for Tencent Cloud Yuanbao Search and source verification | [源码](https://github.com/yangwei251003/yuanbao-search-skill) |
-| `zhiying-site-builder` | 职映求职网站从需求到交付的开发工作流Skill与阶段模板。 | [源码](https://github.com/yangwei251003/zhiying-site-builder) |
-| `zhiying-webdev-skill` | 职映网站开发状态机原型Skill，完整保留源码和未实现范围。 | [源码](https://github.com/yangwei251003/zhiying-webdev-skill) |
 
 </details>
 
@@ -142,16 +138,14 @@
 </details>
 
 <details>
-<summary><strong>网页与互动 · 41 个仓库</strong></summary>
+<summary><strong>网页与互动 · 38 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
 | `aether-null` | AETHER//NULL：可离线构建的3D数字艺术体验，含着色器、交互音频与七章叙事。 | [源码](https://github.com/yangwei251003/aether-null) · [网页 / 导览](https://yangwei251003.github.io/aether-null/) |
 | `aippt-studio` | AI演示工作台：编辑器、API、Worker与可复现的PPTX/PDF/PNG导出。 | [源码](https://github.com/yangwei251003/aippt-studio) · [网页 / 导览](https://yangwei251003.github.io/aippt-studio/) |
-| `algorithm-wonderland-site` | 原V1构建产物与兼容跳转入口；当前main转向2.0，V1原产物按标签保留。 | [源码](https://github.com/yangwei251003/algorithm-wonderland-site) · [网页 / 导览](https://yangwei251003.github.io/algorithm-wonderland-site/) |
 | `algorithm-wonderland` | 算法奇境：84项中文算法原理实验、252张科普漫画、Manim制作源码与Remotion交互；2.0审查版开源项目 | [源码](https://github.com/yangwei251003/algorithm-wonderland) · [网页 / 导览](https://yangwei251003.github.io/algorithm-wonderland/) |
 | `animal-world-cup` | Animal World Cup：基于Apache开源项目的动物足球观赛与联机游戏工程。 | [源码](https://github.com/yangwei251003/animal-world-cup) · [网页 / 导览](https://yangwei251003.github.io/animal-world-cup/) |
-| `brainboost-flutter` | Flutter初始化计数器骨架，完整平台源码与真实Web预览；独立于同名Vite脑训练游戏。 | [源码](https://github.com/yangwei251003/brainboost-flutter) · [网页 / 导览](https://yangwei251003.github.io/brainboost-flutter/) |
 | `brainboost` | BrainBoost：八种浏览器小游戏与本地示例问答，离线资源与训练记录。 | [源码](https://github.com/yangwei251003/brainboost) · [网页 / 导览](https://yangwei251003.github.io/brainboost/) |
 | `carbonpie` | 碳果派：Expo/React Native低碳记录、像素家园与独立微信原型，默认本机离线体验。 | [源码](https://github.com/yangwei251003/carbonpie) · [网页 / 导览](https://yangwei251003.github.io/carbonpie/) |
 | `career-workbench` | 职业发展工作台：本地成果证据、事实核验、决策复盘与40张项目蓝图，附静态阅读体验。 | [源码](https://github.com/yangwei251003/career-workbench) · [网页 / 导览](https://yangwei251003.github.io/career-workbench/) |
@@ -167,7 +161,6 @@
 | `mapcatbox-app` | MapCatBox Next.js 本地离线原型：合成猫咪地图、养成和资料保存；云端与定位仍开发中。 | [源码](https://github.com/yangwei251003/mapcatbox-app) · [网页 / 导览](https://yangwei251003.github.io/mapcatbox-app/) |
 | `mapcatbox-local` | MapCat本地猫地图原型：合成地点、点赞评论与本地保存，默认不请求定位。 | [源码](https://github.com/yangwei251003/mapcatbox-local) · [网页 / 导览](https://yangwei251003.github.io/mapcatbox-local/) |
 | `penguin-reflection-lab` | 企鹅学习联想：4页静态创作原型，默认合成输入与本机规则；非诊断工具，可选个人后端另配。 | [源码](https://github.com/yangwei251003/penguin-reflection-lab) · [网页 / 导览](https://yangwei251003.github.io/penguin-reflection-lab/) |
-| `personal-portfolio-lite` | 个人作品导航：轻量静态主页与保留性能观测源码的早期内联版本。 | [源码](https://github.com/yangwei251003/personal-portfolio-lite) · [网页 / 导览](https://yangwei251003.github.io/personal-portfolio-lite/) |
 | `real-world-learning-mentor` | 真实项目学习导师Skill，附状态脚本、完整原有测试与研究来源。 | [源码](https://github.com/yangwei251003/real-world-learning-mentor) |
 | `resilience-atlas` | 百折万象：七世界个人站模板，明确示例履历与AI素材，并保留同项目历史检查点。 | [源码](https://github.com/yangwei251003/resilience-atlas) · [网页 / 导览](https://yangwei251003.github.io/resilience-atlas/) |
 | `science-animation-skill-lab` | 七种科普动画工具的互动实测：PLC、微缩分拣线、机械拆解与冰晶实验。 | [源码](https://github.com/yangwei251003/science-animation-skill-lab) · [网页 / 导览](https://yangwei251003.github.io/science-animation-skill-lab/) |
