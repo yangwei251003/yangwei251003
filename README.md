@@ -25,7 +25,7 @@
 | **余烬灯塔** | MIT上游改编的中文塔防与简化微电网预算；不是工程电网仿真 | [直接游玩](https://yangwei251003.github.io/last-beacon-complete/) · [源码与归属](https://github.com/yangwei251003/last-beacon-complete) |
 | **巡点** | STM32与ESP协作巡检研究原型，硬件和实际场景验证范围另列 | [源码与复现说明](https://github.com/yangwei251003/active-inspection) |
 
-以下按用途列出 118 个公开项目仓库（2026 年 12 月 16 日核对，不含本页仓库）；同项目历史分支放回原仓，私有资料与未完成来源核对的安装包不作为公开作品。其余本地项目仍在迁移，目录会持续补齐。
+以下按用途列出 115 个公开项目仓库（2026 年 12 月 16 日核对，不含本页仓库）；同项目历史分支放回原仓，私有资料与未完成来源核对的安装包不作为公开作品。其余本地项目仍在迁移，目录会持续补齐。
 
 <details>
 <summary><strong>Skill、插件与适配 · 37 个仓库</strong></summary>
@@ -142,7 +142,7 @@
 </details>
 
 <details>
-<summary><strong>网页与互动 · 44 个仓库</strong></summary>
+<summary><strong>网页与互动 · 41 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
@@ -167,7 +167,6 @@
 | `mapcatbox-app` | MapCatBox Next.js 本地离线原型：合成猫咪地图、养成和资料保存；云端与定位仍开发中。 | [源码](https://github.com/yangwei251003/mapcatbox-app) · [网页 / 导览](https://yangwei251003.github.io/mapcatbox-app/) |
 | `mapcatbox-local` | MapCat本地猫地图原型：合成地点、点赞评论与本地保存，默认不请求定位。 | [源码](https://github.com/yangwei251003/mapcatbox-local) · [网页 / 导览](https://yangwei251003.github.io/mapcatbox-local/) |
 | `penguin-reflection-lab` | 企鹅学习联想：4页静态创作原型，默认合成输入与本机规则；非诊断工具，可选个人后端另配。 | [源码](https://github.com/yangwei251003/penguin-reflection-lab) · [网页 / 导览](https://yangwei251003.github.io/penguin-reflection-lab/) |
-| `personal-brand-website` | 独立长主页Hero原型，保留占位内容与开发中状态、可复现静态预览。 | [源码](https://github.com/yangwei251003/personal-brand-website) · [网页 / 导览](https://yangwei251003.github.io/personal-brand-website/) |
 | `personal-portfolio-lite` | 个人作品导航：轻量静态主页与保留性能观测源码的早期内联版本。 | [源码](https://github.com/yangwei251003/personal-portfolio-lite) · [网页 / 导览](https://yangwei251003.github.io/personal-portfolio-lite/) |
 | `real-world-learning-mentor` | 真实项目学习导师Skill，附状态脚本、完整原有测试与研究来源。 | [源码](https://github.com/yangwei251003/real-world-learning-mentor) |
 | `resilience-atlas` | 百折万象：七世界个人站模板，明确示例履历与AI素材，并保留同项目历史检查点。 | [源码](https://github.com/yangwei251003/resilience-atlas) · [网页 / 导览](https://yangwei251003.github.io/resilience-atlas/) |
@@ -175,7 +174,6 @@
 | `shukan-city-explorer` | 数瞰城市：城市指标与三维地图研究源码，Pages使用明确标注的合成数据演示。 | [源码](https://github.com/yangwei251003/shukan-city-explorer) · [网页 / 导览](https://yangwei251003.github.io/shukan-city-explorer/) |
 | `stm32-ai-mentor` | STM32项目学习导师Skill，完整软件测试、模板与空状态入口。 | [源码](https://github.com/yangwei251003/stm32-ai-mentor) |
 | `stm32-learning-workbench` | 单文件STM32学习笔记工作台，支持项目、打卡、收藏和本地备份恢复。 | [源码](https://github.com/yangwei251003/stm32-learning-workbench) · [网页 / 导览](https://yangwei251003.github.io/stm32-learning-workbench/) |
-| `twilight-gilded-portfolio` | 暮色金工：独立Hero与持久化设计Studio，静态导出、原型内容与组件许可明确。 | [源码](https://github.com/yangwei251003/twilight-gilded-portfolio) · [网页 / 导览](https://yangwei251003.github.io/twilight-gilded-portfolio/) |
 | `visual-expression-atlas` | 看见效果，叫得出名字：网页动效、剪辑、视觉设计和工程图示的原创互动术语图鉴。 | [源码](https://github.com/yangwei251003/visual-expression-atlas) · [网页 / 导览](https://yangwei251003.github.io/visual-expression-atlas/) |
 | `wechat-official-article-designer` | 公众号文章设计Skill与完整本地构建校验器，附原创虚构文章预览。 | [源码](https://github.com/yangwei251003/wechat-official-article-designer) · [网页 / 导览](https://yangwei251003.github.io/wechat-official-article-designer/) |
 | `weichen-career-lab` | 杨炜晨的40个职业与创业实践应用：技术销售、无人机与能源、团队交付、英语和经营。浏览器本地保存数据。 | [源码](https://github.com/yangwei251003/weichen-career-lab) · [网页 / 导览](https://yangwei251003.github.io/weichen-career-lab/) |
@@ -183,7 +181,6 @@
 | `wenya-starmap` | 问芽星图：英语学习网站与配音学习交互源码，含静态功能导览。 | [源码](https://github.com/yangwei251003/wenya-starmap) · [网页 / 导览](https://yangwei251003.github.io/wenya-starmap/) |
 | `xinghai-hub` | 星海员工成长中心：微信小程序、H5与离线轻工具，使用虚构本地示例。 | [源码](https://github.com/yangwei251003/xinghai-hub) · [网页 / 导览](https://yangwei251003.github.io/xinghai-hub/) |
 | `xinjian-manyou` | 心间漫游 · 心理学可视化博物馆。28个知识主题、168格原创漫画、逐课双语Vibe短片与互动学习。 | [源码](https://github.com/yangwei251003/xinjian-manyou) · [网页 / 导览](https://yangwei251003.github.io/xinjian-manyou/) |
-| `yuemumu-rewards-platform` | 粤木木积分平台：微信/H5/API/MySQL，默认虚构本地示例与静态演示导览。 | [源码](https://github.com/yangwei251003/yuemumu-rewards-platform) · [网页 / 导览](https://yangwei251003.github.io/yuemumu-rewards-platform/) |
 | `zhishang-youshu` | 纸上有数：剪纸结构与几何交互实验工坊，提供课程、作品保存与纸样导出。 | [源码](https://github.com/yangwei251003/zhishang-youshu) · [网页 / 导览](https://yangwei251003.github.io/zhishang-youshu/) |
 | `zhiwei-ai-learning` | 智维AI学习：多Agent学习系统与同项目历史源码检查点，提供合成案例与本地运行说明。 | [源码](https://github.com/yangwei251003/zhiwei-ai-learning) · [网页 / 导览](https://yangwei251003.github.io/zhiwei-ai-learning/) |
 | `zhiyin-lianchuang-web` | 智印联创：印刷行业协作原型、合成演示与保留历史CloudBase源检查点，真实后端需自行配置。 | [源码](https://github.com/yangwei251003/zhiyin-lianchuang-web) · [网页 / 导览](https://yangwei251003.github.io/zhiyin-lianchuang-web/) |
