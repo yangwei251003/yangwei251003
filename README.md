@@ -8,11 +8,35 @@
 
 在 AI 协作项目中，我主要负责**需求调研、整体策划、任务拆解、提示词设计和交付检查**；具体技术实施与协作边界见各项目文档。当前职业探索方向是电力场景无人机技术销售，并拓展英语技术表达与海外业务能力。
 
-[算法奇境当前在线体验](https://yangwei251003.github.io/algorithm-wonderland/) · [全部公开仓库](https://github.com/yangwei251003?tab=repositories)
+## 选一条路线，用 90 秒看一个问题
+
+每条路线都可以直接打开，无需登录。先试着给出判断，再展开下方的核对要点。
+
+| 想了解的方向 | 先看 30 秒 | 动手或判断 40 秒 | 用 20 秒讲清楚 |
+| --- | --- | --- | --- |
+| **电力技术销售** | 打开[巡点 · 现场概览](https://yangwei251003.github.io/active-inspection/)，找到模拟设备的标记 | 假设客户问「收到转动指令，能证明镜头已对准吗？」对照页面中的指令状态与实测位置 | 给出能承诺的一项能力和需要现场补验的一项条件 |
+| **教学演示** | 打开[叶序灯双盘实验](https://yangwei251003.github.io/phyllotaxis/compare.html)，先选同为黄金角 | 暂停在同一时刻，把右盘换成 144°，再轻推滑块 | 为什么恰好聚成五束光？哪个变量变了？ |
+| **工程验证** | 打开[电机测量实验](https://yangwei251003.github.io/automation-simulation-labs/bench.html#pwm)，记录 1480 rpm 的读数 | 保持占空比不变，将输入转速改到 1500 rpm，比较脉冲数与误差 | 找出表显的最小步长，说明误差能否归因于电机 |
+
+<details>
+<summary>核对要点与验证边界</summary>
+
+- **巡点**能演示指令状态和证据记录。指令已接收无法证明机构到位。工程验收还要核对位置反馈和现场画面，页面展示的是桌面原型模拟器。
+- **叶序灯**两盘按灯号共用同一组颜色。每隔五盏灯转过 720°，恰好两圈。改变的是生长角。
+- **电机实验**的计数分别是 49 和 50，对应 1470 和 1500 rpm。每个脉冲对应 30 rpm，前一组少 10 rpm 来自模型的计数取整。该实验没有测量真实电机。
+
+</details>
+
+[算法奇境当前体验](https://yangwei251003.github.io/algorithm-wonderland/) · [造物手记](https://yangwei251003.github.io/weichen-in-focus/#works) · [全部公开仓库](https://github.com/yangwei251003?tab=repositories)
+
+<details>
+<summary>查看算法奇境第一版的历史画面</summary>
 
 [![算法奇境第一版首页真实运行截图](assets/algorithm-wonderland-v1.png)](https://yangwei251003.github.io/algorithm-wonderland/)
 
 <sub>历史画面：算法奇境第一版；当前线上为2.0审查版。点击截图打开当前版本，功能与审查范围以当前项目说明为准。</sub>
+
+</details>
 
 ## 项目导航
 
