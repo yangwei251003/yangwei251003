@@ -112,7 +112,7 @@
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
-| `ai3d-future-courtyard` | 低多边形未来庭院：同一GLB的Blender源、Godot第三人称与Three.js交互查看器。 | [源码](https://github.com/yangwei251003/ai3d-future-courtyard) · [网页 / 导览](https://yangwei251003.github.io/ai3d-future-courtyard/) |
+| `ai3d-future-courtyard` | 星潮庭院 · 自由步行、双阁点灯、昼夜水景与云端俯瞰，附初代 Godot 与 Web 对照。 | [源码](https://github.com/yangwei251003/ai3d-future-courtyard) · [网页 / 导览](https://yangwei251003.github.io/ai3d-future-courtyard/) |
 | `chess-study-atelier` | 国际象棋研习工具 · 3D 棋谱、意大利开局应变、离线 Stockfish 和微软普通话教练 | [源码](https://github.com/yangwei251003/chess-study-atelier) · [网页 / 导览](https://yangwei251003.github.io/chess-study-atelier/) |
 | `last-beacon-complete` | 余烬灯塔：MIT上游改编、离线中文塔防与微电网游戏，保全两份本地源码历史。 | [源码](https://github.com/yangwei251003/last-beacon-complete) · [网页 / 导览](https://yangwei251003.github.io/last-beacon-complete/) |
 | `liberty-go-dojo` | 弈间 · 中文 3D 围棋研习室，含 48 节微课、端侧 KataGo、人机对练、微软晓晓讲解与 SGF 复盘 | [源码](https://github.com/yangwei251003/liberty-go-dojo) · [网页 / 导览](https://yangwei251003.github.io/liberty-go-dojo/) |
