@@ -25,43 +25,30 @@
 | **余烬灯塔** | MIT上游改编的中文塔防与简化微电网预算；不是工程电网仿真 | [直接游玩](https://yangwei251003.github.io/last-beacon-complete/) · [源码与归属](https://github.com/yangwei251003/last-beacon-complete) |
 | **巡点** | STM32与ESP协作巡检研究原型，硬件和实际场景验证范围另列 | [源码与复现说明](https://github.com/yangwei251003/active-inspection) |
 
-以下按用途列出 108 个公开项目仓库（2026 年 12 月 16 日核对，不含本页仓库）；同项目历史分支放回原仓，私有资料与未完成来源核对的安装包不作为公开作品。其余本地项目仍在迁移，目录会持续补齐。
+以下按用途列出 72 个公开项目仓库（2026 年 12 月 17 日核对，另有本页仓库）。同一项目的案例、工具和技能可从主仓库的独立目录进入。
+
+[浏览《造物手记》](https://yangwei251003.github.io/weichen-in-focus/#works) · [40 个职业应用](https://yangwei251003.github.io/weichen-career-lab/) · [职映交互沙盘](https://yangwei251003.github.io/zhiying/sandbox/) · [六祖文化导览](https://yangwei251003.github.io/liuzu-cloud-map/tour/) · [技能合集](https://github.com/yangwei251003/yangwei-skills)
 
 <details>
-<summary><strong>Skill、插件与适配 · 33 个仓库</strong></summary>
+<summary><strong>Skill、插件与适配 · 18 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
-| `agent-work-boundaries` | Agent 工作边界：项目记录、交接摘要与独立协作的可核验工作流。 | [源码](https://github.com/yangwei251003/agent-work-boundaries) |
 | `ai-super-image-art-director` | AI美术流程Skill：53风格标签检索、提示词构建、QA状态与PNG导出，附真实离线合成演示；生图依赖宿主工具。 | [源码](https://github.com/yangwei251003/ai-super-image-art-director) · [网页 / 导览](https://yangwei251003.github.io/ai-super-image-art-director/) |
-| `asset-reverse-engineer-skill` | 素材结构化拆解工作流Skill，保留证据、来源与重建边界。 | [源码](https://github.com/yangwei251003/asset-reverse-engineer-skill) |
-| `batch-file-processor` | 批量文件处理工作流Skill，范围预览、转换工具选择与执行后复核。 | [源码](https://github.com/yangwei251003/batch-file-processor) |
-| `yangwei-skills` | 四个独立技能，包含 CLI、REA 本机入口与职映两套开发工作流。 | [合集](https://github.com/yangwei251003/yangwei-skills) · [CLI](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/cli-anything-local) · [REA](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/rea-local) · [建站流程](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/zhiying-site-builder) · [开发状态机](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/zhiying-webdev) |
+| `yangwei-skills` | 七个独立技能，涵盖 CLI、REA、职映、协作、资讯和写作。 | [合集](https://github.com/yangwei251003/yangwei-skills) · [CLI](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/cli-anything-local) · [REA](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/rea-local) · [建站流程](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/zhiying-site-builder) · [开发状态机](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/zhiying-webdev) · [协作边界](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/agent-work-boundaries) · [客户资讯](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/client-intelligence-platform) · [中文修订](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/plainspoken-undercurrent) |
 | `codex-computer-operator` | Codex 电脑操作入口：能力检查、状态核对与操作验证的本地 Skill。 | [源码](https://github.com/yangwei251003/codex-computer-operator) |
 | `codex-web-skill-adapters` | 面向 Codex 的 MotionSites 建站与服装交互模板适配，含 Windows 兼容性修正和上游安装示例。 | [源码](https://github.com/yangwei251003/codex-web-skill-adapters) · [网页 / 导览](https://yangwei251003.github.io/codex-web-skill-adapters/) |
-| `competition-form-autofill` | 比赛材料填写工作流Skill，依赖宿主文档能力，不捆绑个人报名资料。 | [源码](https://github.com/yangwei251003/competition-form-autofill) |
-| `deepseek-harness-local-toolkit` | DeepSeek Harness本机启动、导入、诊断与模式Skill，附隔离fixture和可移植配置说明。 | [源码](https://github.com/yangwei251003/deepseek-harness-local-toolkit) |
-| `dsh-polyglot-compat` | DSH多模型插件兼容分支，保留Jesse-njx上游MIT与prepareCall回环验证。 | [源码](https://github.com/yangwei251003/dsh-polyglot-compat) |
-| `dsh-skin-local` | DSH皮肤模块本地定制：16色板与独立模块预览，保留KinGao294上游归属。 | [源码](https://github.com/yangwei251003/dsh-skin-local) · [网页 / 导览](https://yangwei251003.github.io/dsh-skin-local/) |
+| `deepseek-harness-local-toolkit` | DeepSeek Harness本机启动、导入、诊断与模式Skill，附隔离fixture和可移植配置说明。 | [源码](https://github.com/yangwei251003/deepseek-harness-local-toolkit) · [模型兼容](https://github.com/yangwei251003/deepseek-harness-local-toolkit/tree/main/plugins/dsh-polyglot-compat) · [主题色板](https://yangwei251003.github.io/deepseek-harness-local-toolkit/skin/) |
 | `dynamic-skill-router-plugin` | Codex动态技能路由器插件：便携入口、配置示例与隐私友好的依赖检查。 | [源码](https://github.com/yangwei251003/dynamic-skill-router-plugin) |
 | `dynamic-skill-router` | 动态技能路由器：基于任务发现Skill、MCP与插件建议，附隔离示例和stdio服务。 | [源码](https://github.com/yangwei251003/dynamic-skill-router) |
 | `easyeda-local-mcp-adapter` | 嘉立创EDA专业版本地Bridge的非官方Python MCP适配器，提供隔离测试与接入说明。 | [源码](https://github.com/yangwei251003/easyeda-local-mcp-adapter) |
-| `four-style-motion-video` | Codex skill for code-driven motion graphics, four narrative styles, and visual, motion, and sound review | [源码](https://github.com/yangwei251003/four-style-motion-video) |
-| `homepage-skill-windows-fixes` | Personal Homepage Skill 的两项 Windows 换行与路径修补；保留上游非商业许可。 | [源码](https://github.com/yangwei251003/homepage-skill-windows-fixes) |
-| `math-modeling-pipeline-master` | 数学建模阶段清单与历史技能映射参考，外部工具按需核实。 | [源码](https://github.com/yangwei251003/math-modeling-pipeline-master) |
 | `math-modeling-super-brain` | 数学建模任务工作流与本地Skill分类扫描器，附原创隔离示例。 | [源码](https://github.com/yangwei251003/math-modeling-super-brain) |
 | `novel-to-comic-pipeline` | Codex Agent Skill：小说拆解、角色定妆、整页中文漫画生成、视觉质检与续跑 | [源码](https://github.com/yangwei251003/novel-to-comic-pipeline) |
-| `omnimodal-prompt-architect-skill` | 多模态提示词设计与检查工作流Skill，附完整本地参考。 | [源码](https://github.com/yangwei251003/omnimodal-prompt-architect-skill) |
 | `on-demand-tools` | Windows配置开关与恢复记录工具，附可移植Skill和隔离示例。 | [源码](https://github.com/yangwei251003/on-demand-tools) |
-| `plainspoken-undercurrent` | 中文叙事修订Skill与零依赖表层文本分析器，保留事实和创作边界。 | [源码](https://github.com/yangwei251003/plainspoken-undercurrent) |
 | `resumecraft-skill` | 职业材料工作流与本地Word排版，附虚构示例及完整Python/Node源码。 | [源码](https://github.com/yangwei251003/resumecraft-skill) |
-| `rural-revitalization-analysis` | 乡村振兴统计分析备忘Skill，字段约定与历史方法记录。 | [源码](https://github.com/yangwei251003/rural-revitalization-analysis) |
 | `vibe-product-director-skill` | 产品开发导演工作流，保全2.0至2.2版本、打包安装工具与原有校验。 | [源码](https://github.com/yangwei251003/vibe-product-director-skill) |
-| `video-creation-director` | 统一视频创作 Skill：真实素材、字体与动效、模板研究、抖音解析和有证据的验收；附 Remotion 横竖屏示例 | [源码](https://github.com/yangwei251003/video-creation-director) · [网页 / 导览](https://yangwei251003.github.io/video-creation-director/) |
-| `video-link-reader` | 视频证据读取Skill与Python分析器，附原创视频和真实抽帧OCR演示。 | [源码](https://github.com/yangwei251003/video-link-reader) |
-| `wechat-article-reader` | 微信文章读取工作流与可移植MCP客户端，附合成本地传输示例。 | [源码](https://github.com/yangwei251003/wechat-article-reader) |
-| `weekly-inspiration` | 手动发起的每周项目灵感与旧项目复查Skill，个人状态留在本地。 | [源码](https://github.com/yangwei251003/weekly-inspiration) |
-| `weixin-reader-mcp-local` | Bwkyd微信阅读MCP本机兼容分支，保留MIT/Apache归属，附离线stdio验证与安装导览。 | [源码](https://github.com/yangwei251003/weixin-reader-mcp-local) · [网页 / 导览](https://yangwei251003.github.io/weixin-reader-mcp-local/) |
+| `video-creation-director` | 统一视频创作 Skill：真实素材、字体与动效、模板研究、抖音解析和有证据的验收；附 Remotion 横竖屏示例 | [源码](https://github.com/yangwei251003/video-creation-director) · [网页 / 导览](https://yangwei251003.github.io/video-creation-director/) · [四类动效](https://github.com/yangwei251003/video-creation-director/tree/main/skills/four-style-motion-video) · [视频取证](https://github.com/yangwei251003/video-creation-director/tree/main/skills/video-link-reader) |
+| `wechat-article-reader` | 微信文章读取工作流与可移植MCP客户端，附合成本地传输示例。 | [源码](https://github.com/yangwei251003/wechat-article-reader) · [MCP 阅读器](https://yangwei251003.github.io/wechat-article-reader/reader/) |
 | `windows-font-audit` | Windows 字体审计与清理辅助：只读报告、受控预览与备份验证。 | [源码](https://github.com/yangwei251003/windows-font-audit) |
 | `xiaozhixixi-dev-guardian` | 小智析析定制开发守门插件：调研与工具映射预检、阶段证据记录、Progress交接；含可运行合成CLI演示。 | [源码](https://github.com/yangwei251003/xiaozhixixi-dev-guardian) · [网页 / 导览](https://yangwei251003.github.io/xiaozhixixi-dev-guardian/) |
 | `yuanbao-search-skill` | Codex skill for Tencent Cloud Yuanbao Search and source verification | [源码](https://github.com/yangwei251003/yuanbao-search-skill) |
@@ -69,22 +56,17 @@
 </details>
 
 <details>
-<summary><strong>工具与应用 · 12 个仓库</strong></summary>
+<summary><strong>工具与应用 · 7 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
-| `campus-material-toolkit` | 校园物料工具集：海报打包、图片目录、PDF及DOCX生成，以合成素材展示可运行流程。 | [源码](https://github.com/yangwei251003/campus-material-toolkit) · [网页 / 导览](https://yangwei251003.github.io/campus-material-toolkit/) |
-| `careerflow` | 职航 CareerFlow：面向所有求职者的本机工作空间，多源岗位核验、事实简历、申请与回应；公开演示为只读样例。 | [源码](https://github.com/yangwei251003/careerflow) · [网页 / 导览](https://yangwei251003.github.io/careerflow/) |
-| `document-production-toolkit` | 文档制作工具箱：保全55份历史程序，使用合成资料重现DOCX、XLSX与Markdown子流程。 | [源码](https://github.com/yangwei251003/document-production-toolkit) · [网页 / 导览](https://yangwei251003.github.io/document-production-toolkit/) |
-| `document-reconciliation-study` | 单据文本与版式源码研究：8份历史程序替换私密常量，附可独立运行的中文数字解析示例。 | [源码](https://github.com/yangwei251003/document-reconciliation-study) |
+| `careerflow` | 职航 CareerFlow：面向所有求职者的本机工作空间，多源岗位核验、事实简历、申请与回应；公开演示为只读样例。 | [源码](https://github.com/yangwei251003/careerflow) · [网页 / 导览](https://yangwei251003.github.io/careerflow/) · [JobPilot](https://yangwei251003.github.io/careerflow/jobpilot/) |
+| `document-production-toolkit` | 文档制作工具箱：保全55份历史程序，使用合成资料重现DOCX、XLSX与Markdown子流程。 | [源码](https://github.com/yangwei251003/document-production-toolkit) · [网页 / 导览](https://yangwei251003.github.io/document-production-toolkit/) · [校园物料](https://yangwei251003.github.io/document-production-toolkit/campus/) |
 | `jianzuo-workbench` | 简作本地运营工作台：完整Web/API/模拟站/扩展源码、审批与任务队列。 | [源码](https://github.com/yangwei251003/jianzuo-workbench) · [网页 / 导览](https://yangwei251003.github.io/jianzuo-workbench/) |
-| `jobpilot` | 本地岗位匹配工作台：FastAPI/SQLite、规则分析与浏览器界面，默认离线。 | [源码](https://github.com/yangwei251003/jobpilot) · [网页 / 导览](https://yangwei251003.github.io/jobpilot/) |
 | `lixu-prompt-studio` | 理序 · 把口述想法整理成能交给 AI 的提示词。Windows + Codex 流式生成、优化解读、执行计划与网页交互样例。 | [源码](https://github.com/yangwei251003/lixu-prompt-studio) · [网页 / 导览](https://yangwei251003.github.io/lixu-prompt-studio/) |
 | `local-voice-workstation` | Windows 上 Voicebox 和 Qwen3-TTS 的本地 CPU 工作站，支持 CLI、stdio MCP、语音克隆和多角色对白。 | [源码](https://github.com/yangwei251003/local-voice-workstation) |
-| `presentation-delivery-toolkit` | 演示文稿交付脚本档案：多轮排版与审查源码，附标准库源码ZIP及逐成员完整性校验。 | [源码](https://github.com/yangwei251003/presentation-delivery-toolkit) |
 | `saybridge` | 开口练 · SayBridge  /  352 道分层中译英词句、输入法听写、语义反馈及跨端间隔复习 | [源码](https://github.com/yangwei251003/saybridge) · [网页 / 导览](https://saybridge-yangwei.netlify.app/) |
 | `system-space` | 余量 · Windows 内存监控、磁盘空间分析与清理工作台 | [源码](https://github.com/yangwei251003/system-space) · [网页 / 导览](https://yangwei251003.github.io/system-space/) |
-| `windows-maintenance-script-archive` | Windows维护脚本档案：历史源码保全、机器常量脱敏，提供可直接运行的只读目录盘点。 | [源码](https://github.com/yangwei251003/windows-maintenance-script-archive) |
 
 </details>
 
@@ -102,43 +84,37 @@
 </details>
 
 <details>
-<summary><strong>游戏、三维与动效 · 11 个仓库</strong></summary>
+<summary><strong>游戏、三维与动效 · 8 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
 | `ai3d-future-courtyard` | 低多边形未来庭院：同一GLB的Blender源、Godot第三人称与Three.js交互查看器。 | [源码](https://github.com/yangwei251003/ai3d-future-courtyard) · [网页 / 导览](https://yangwei251003.github.io/ai3d-future-courtyard/) |
 | `chess-study-atelier` | 国际象棋研习工具 · 3D 棋谱、意大利开局应变、离线 Stockfish 和微软普通话教练 | [源码](https://github.com/yangwei251003/chess-study-atelier) · [网页 / 导览](https://yangwei251003.github.io/chess-study-atelier/) |
-| `framefields-motion-demo` | 两段代码驱动动效：TypeScript/WebGPU原生渲染与程序配乐，附可直接播放成片。 | [源码](https://github.com/yangwei251003/framefields-motion-demo) · [网页 / 导览](https://yangwei251003.github.io/framefields-motion-demo/) |
 | `last-beacon-complete` | 余烬灯塔：MIT上游改编、离线中文塔防与微电网游戏，保全两份本地源码历史。 | [源码](https://github.com/yangwei251003/last-beacon-complete) · [网页 / 导览](https://yangwei251003.github.io/last-beacon-complete/) |
 | `liberty-go-dojo` | 弈间 · 中文 3D 围棋研习室，含 48 节微课、端侧 KataGo、人机对练、微软晓晓讲解与 SGF 复盘 | [源码](https://github.com/yangwei251003/liberty-go-dojo) · [网页 / 导览](https://yangwei251003.github.io/liberty-go-dojo/) |
 | `low-altitude-twin-pulse` | 低空小队：两界共脉，Godot开发中游戏、完整公开源码与可校验资源附件。 | [源码](https://github.com/yangwei251003/low-altitude-twin-pulse) · [网页 / 导览](https://yangwei251003.github.io/low-altitude-twin-pulse/) |
-| `motion-observatory` | 26 Chinese web animation demonstrations through an interactive 3D keyboard showroom | [源码](https://github.com/yangwei251003/motion-observatory) · [网页 / 导览](https://yangwei251003.github.io/motion-observatory/) |
+| `motion-observatory` | 26 Chinese web animation demonstrations through an interactive 3D keyboard showroom | [源码](https://github.com/yangwei251003/motion-observatory) · [网页 / 导览](https://yangwei251003.github.io/motion-observatory/) · [动效样片](https://yangwei251003.github.io/motion-observatory/framefields/) · [泡泡蛙](https://yangwei251003.github.io/motion-observatory/frog/) |
 | `polyforge-local` | PolyForge 本地兼容派生：参数化模型、Windows 原生工具修复与可旋转示例。 | [源码](https://github.com/yangwei251003/polyforge-local) · [网页 / 导览](https://yangwei251003.github.io/polyforge-local/) |
-| `pond-skip` | 泡泡蛙校园漫游 · Three.js 滚轮动画与 PowerPoint 自动放映导出 | [源码](https://github.com/yangwei251003/pond-skip) · [网页 / 导览](https://yangwei251003.github.io/pond-skip/) |
-| `snowflake-hexagon-film` | 原创雪晶六方对称科普短片，附 WebGL 画面源、独立动作音效、时间码及素材许可。 | [源码](https://github.com/yangwei251003/snowflake-hexagon-film) · [网页 / 导览](https://yangwei251003.github.io/snowflake-hexagon-film/) |
 | `xiangqi-study-studio` | 弈研棋室：面向进阶棋手的 3D 中国象棋研读、实战应变与跨设备训练。 | [源码](https://github.com/yangwei251003/xiangqi-study-studio) · [网页 / 导览](https://yangwei251003.github.io/xiangqi-study-studio/) |
 
 </details>
 
 <details>
-<summary><strong>硬件与嵌入式 · 9 个仓库</strong></summary>
+<summary><strong>硬件与嵌入式 · 6 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
-| `8051-led-chaser` | AT89C51流水灯课堂：两份C固件、可编辑电路、Keil采样与单向ngspice负载模型。 | [源码](https://github.com/yangwei251003/8051-led-chaser) · [网页 / 导览](https://yangwei251003.github.io/8051-led-chaser/) |
-| `8051-two-digit-counter` | 8051双位数码管计数器：C51源码、Proteus工程和可复现编译，实板待验证。 | [源码](https://github.com/yangwei251003/8051-two-digit-counter) |
 | `active-inspection` | 巡点：STM32与ESP协作的主动巡检研究原型，包含固件、硬件设计和本地复现说明。 | [源码](https://github.com/yangwei251003/active-inspection) · [网页 / 导览](https://yangwei251003.github.io/active-inspection/) |
-| `automation-simulation-labs` | PLC、HMI 和 8051 的教学仿真源码，含水处理、交通灯、动画、液晶和点阵等实验。 | [源码](https://github.com/yangwei251003/automation-simulation-labs) · [网页 / 导览](https://yangwei251003.github.io/automation-simulation-labs/) |
-| `dianqi-practice-lab` | 电气实训台：面向电气工程及其自动化学生的 48 个中文三维交互工位、原创漫画与仿真实验。 | [源码](https://github.com/yangwei251003/dianqi-practice-lab) · [网页 / 导览](https://yangwei251003.github.io/dianqi-practice-lab/) |
+| `automation-simulation-labs` | PLC、HMI 和 8051 的教学仿真源码，含水处理、交通灯、动画、液晶和点阵等实验。 | [源码](https://github.com/yangwei251003/automation-simulation-labs) · [网页 / 导览](https://yangwei251003.github.io/automation-simulation-labs/) · [流水灯](https://yangwei251003.github.io/automation-simulation-labs/mcu/8051-led-chaser/simulation/report/) · [双位计数器](https://github.com/yangwei251003/automation-simulation-labs/tree/main/mcu/8051-two-digit-counter) |
+| `dianqi-practice-lab` | 电气实训台：面向电气工程及其自动化学生的 48 个中文三维交互工位、原创漫画与仿真实验。 | [源码](https://github.com/yangwei251003/dianqi-practice-lab) · [网页 / 导览](https://yangwei251003.github.io/dianqi-practice-lab/) · [闭环练习](https://yangwei251003.github.io/dianqi-practice-lab/feedback/) · [企鹅联想](https://yangwei251003.github.io/dianqi-practice-lab/penguin/) |
 | `jlceda-stm32-bringup` | 嘉立创EDA嵌入式开发 Agent：从真实工程连接迁移 STM32F103 固件，定位改板后的引脚冲突并验证。 | [源码](https://github.com/yangwei251003/jlceda-stm32-bringup) · [网页 / 导览](https://yangwei251003.github.io/jlceda-stm32-bringup/) |
 | `phyllotaxis` | PHYLLO叶序灯：F411固件、网页演示与可公开硬件设计，实板尚未验证。 | [源码](https://github.com/yangwei251003/phyllotaxis) · [网页 / 导览](https://yangwei251003.github.io/phyllotaxis/) |
-| `stm32f103-classroom-labs` | STM32F103课堂代码、原始快照和两份最小可链接例程，SDK外置，实板待验证。 | [源码](https://github.com/yangwei251003/stm32f103-classroom-labs) |
 | `tia-portal-v17-local` | TIA Portal V17 MCP 本地派生：C#扩展、离线HMI检查与安装指南，需自备西门子环境。 | [源码](https://github.com/yangwei251003/tia-portal-v17-local) · [网页 / 导览](https://yangwei251003.github.io/tia-portal-v17-local/) |
 
 </details>
 
 <details>
-<summary><strong>网页与互动 · 38 个仓库</strong></summary>
+<summary><strong>网页与互动 · 28 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
@@ -148,28 +124,19 @@
 | `animal-world-cup` | Animal World Cup：基于Apache开源项目的动物足球观赛与联机游戏工程。 | [源码](https://github.com/yangwei251003/animal-world-cup) · [网页 / 导览](https://yangwei251003.github.io/animal-world-cup/) |
 | `brainboost` | BrainBoost：八种浏览器小游戏与本地示例问答，离线资源与训练记录。 | [源码](https://github.com/yangwei251003/brainboost) · [网页 / 导览](https://yangwei251003.github.io/brainboost/) |
 | `carbonpie` | 碳果派：Expo/React Native低碳记录、像素家园与独立微信原型，默认本机离线体验。 | [源码](https://github.com/yangwei251003/carbonpie) · [网页 / 导览](https://yangwei251003.github.io/carbonpie/) |
-| `career-workbench` | 职业发展工作台：本地成果证据、事实核验、决策复盘与40张项目蓝图，附静态阅读体验。 | [源码](https://github.com/yangwei251003/career-workbench) · [网页 / 导览](https://yangwei251003.github.io/career-workbench/) |
-| `client-intelligence-platform` | 客户资讯平台定制Skill：从需求到本地资讯网站的工作流与交付资料预检。 | [源码](https://github.com/yangwei251003/client-intelligence-platform) |
 | `grandma-birthday-album` | 画给奶奶的生日信 · 手绘插画、音乐盒、翻页与许愿蜡烛 | [源码](https://github.com/yangwei251003/grandma-birthday-album) · [网页 / 导览](https://yangwei251003.github.io/grandma-birthday-album/) |
 | `gridwatch` | 灯塔电网：配电约束塔防，原生Canvas、合成音效和离线单文件。 | [源码](https://github.com/yangwei251003/gridwatch) · [网页 / 导览](https://yangwei251003.github.io/gridwatch/) |
-| `human-ai-open-worlds` | Human × AI：七世界个人站模板，含示例身份、静态预览与同项目历史检查点。 | [源码](https://github.com/yangwei251003/human-ai-open-worlds) · [网页 / 导览](https://yangwei251003.github.io/human-ai-open-worlds/) |
 | `lingualens` | Chrome/Edge MV3英语学习侧栏：字幕跳转循环、双语学习与本地复习；附源码构建、合成回归与明确服务边界。 | [源码](https://github.com/yangwei251003/lingualens) |
-| `liuzu-cloud-map` | 六祖云游地图与三端开发线：Next.js/公开GIS资料/候选行程，附可交互静态预览。 | [源码](https://github.com/yangwei251003/liuzu-cloud-map) · [网页 / 导览](https://yangwei251003.github.io/liuzu-cloud-map/) |
-| `liuzu-cloud-tour` | 六祖云游：React/Vite旅游演示与本地后台，含真实静态交互入口。 | [源码](https://github.com/yangwei251003/liuzu-cloud-tour) · [网页 / 导览](https://yangwei251003.github.io/liuzu-cloud-tour/) |
-| `loop-comic-lab` | 闭环漫画体验课 · 五道原创控制原理小练习，支持离线答题与记忆拼图 | [源码](https://github.com/yangwei251003/loop-comic-lab) · [网页 / 导览](https://yangwei251003.github.io/loop-comic-lab/) |
+| `liuzu-cloud-map` | 六祖云游地图与三端开发线：Next.js/公开GIS资料/候选行程，附可交互静态预览。 | [源码](https://github.com/yangwei251003/liuzu-cloud-map) · [网页 / 导览](https://yangwei251003.github.io/liuzu-cloud-map/) · [文化导览](https://yangwei251003.github.io/liuzu-cloud-map/tour/) |
 | `manyou-knowledge-comics` | 广东2027届五科一轮复习：26册114章原创提要、ImageGen漫画、公式条件、科学交互与方法路线（教审待进行） | [源码](https://github.com/yangwei251003/manyou-knowledge-comics) · [网页 / 导览](https://yangwei251003.github.io/manyou-knowledge-comics/) |
-| `mapcatbox-app` | MapCatBox Next.js 本地离线原型：合成猫咪地图、养成和资料保存；云端与定位仍开发中。 | [源码](https://github.com/yangwei251003/mapcatbox-app) · [网页 / 导览](https://yangwei251003.github.io/mapcatbox-app/) |
-| `mapcatbox-local` | MapCat本地猫地图原型：合成地点、点赞评论与本地保存，默认不请求定位。 | [源码](https://github.com/yangwei251003/mapcatbox-local) · [网页 / 导览](https://yangwei251003.github.io/mapcatbox-local/) |
-| `penguin-reflection-lab` | 企鹅学习联想：4页静态创作原型，默认合成输入与本机规则；非诊断工具，可选个人后端另配。 | [源码](https://github.com/yangwei251003/penguin-reflection-lab) · [网页 / 导览](https://yangwei251003.github.io/penguin-reflection-lab/) |
 | `real-world-learning-mentor` | 真实项目学习导师Skill，附状态脚本、完整原有测试与研究来源。 | [源码](https://github.com/yangwei251003/real-world-learning-mentor) |
-| `resilience-atlas` | 百折万象：七世界个人站模板，明确示例履历与AI素材，并保留同项目历史检查点。 | [源码](https://github.com/yangwei251003/resilience-atlas) · [网页 / 导览](https://yangwei251003.github.io/resilience-atlas/) |
-| `science-animation-skill-lab` | 七种科普动画工具的互动实测：PLC、微缩分拣线、机械拆解与冰晶实验。 | [源码](https://github.com/yangwei251003/science-animation-skill-lab) · [网页 / 导览](https://yangwei251003.github.io/science-animation-skill-lab/) |
+| `science-animation-skill-lab` | 七种科普动画工具的互动实测：PLC、微缩分拣线、机械拆解与冰晶实验。 | [源码](https://github.com/yangwei251003/science-animation-skill-lab) · [网页 / 导览](https://yangwei251003.github.io/science-animation-skill-lab/) · [雪晶短片](https://yangwei251003.github.io/science-animation-skill-lab/cases/snowflake-hexagon-film/) |
 | `shukan-city-explorer` | 数瞰城市：城市指标与三维地图研究源码，Pages使用明确标注的合成数据演示。 | [源码](https://github.com/yangwei251003/shukan-city-explorer) · [网页 / 导览](https://yangwei251003.github.io/shukan-city-explorer/) |
 | `stm32-ai-mentor` | STM32项目学习导师Skill，完整软件测试、模板与空状态入口。 | [源码](https://github.com/yangwei251003/stm32-ai-mentor) |
-| `stm32-learning-workbench` | 单文件STM32学习笔记工作台，支持项目、打卡、收藏和本地备份恢复。 | [源码](https://github.com/yangwei251003/stm32-learning-workbench) · [网页 / 导览](https://yangwei251003.github.io/stm32-learning-workbench/) |
+| `stm32-learning-workbench` | 单文件STM32学习笔记工作台，支持项目、打卡、收藏和本地备份恢复。 | [源码](https://github.com/yangwei251003/stm32-learning-workbench) · [网页 / 导览](https://yangwei251003.github.io/stm32-learning-workbench/) · [F103 课堂](https://github.com/yangwei251003/stm32-learning-workbench/tree/main/cases/stm32f103-classroom-labs) |
 | `visual-expression-atlas` | 看见效果，叫得出名字：网页动效、剪辑、视觉设计和工程图示的原创互动术语图鉴。 | [源码](https://github.com/yangwei251003/visual-expression-atlas) · [网页 / 导览](https://yangwei251003.github.io/visual-expression-atlas/) |
 | `wechat-official-article-designer` | 公众号文章设计Skill与完整本地构建校验器，附原创虚构文章预览。 | [源码](https://github.com/yangwei251003/wechat-official-article-designer) · [网页 / 导览](https://yangwei251003.github.io/wechat-official-article-designer/) |
-| `weichen-career-lab` | 杨炜晨的40个职业与创业实践应用：技术销售、无人机与能源、团队交付、英语和经营。浏览器本地保存数据。 | [源码](https://github.com/yangwei251003/weichen-career-lab) · [网页 / 导览](https://yangwei251003.github.io/weichen-career-lab/) |
+| `weichen-career-lab` | 杨炜晨的40个职业与创业实践应用：技术销售、无人机与能源、团队交付、英语和经营。浏览器本地保存数据。 | [源码](https://github.com/yangwei251003/weichen-career-lab) · [网页 / 导览](https://yangwei251003.github.io/weichen-career-lab/) · [项目蓝图](https://yangwei251003.github.io/weichen-career-lab/blueprints/) |
 | `weichen-in-focus` | 杨炜晨的交互作品集 · 工程实践、交互设计、视觉叙事与 Three.js 个人肖像 | [源码](https://github.com/yangwei251003/weichen-in-focus) · [网页 / 导览](https://yangwei251003.github.io/weichen-in-focus/) |
 | `wenya-starmap` | 问芽星图：英语学习网站与配音学习交互源码，含静态功能导览。 | [源码](https://github.com/yangwei251003/wenya-starmap) · [网页 / 导览](https://yangwei251003.github.io/wenya-starmap/) |
 | `xinghai-hub` | 星海员工成长中心：微信小程序、H5与离线轻工具，使用虚构本地示例。 | [源码](https://github.com/yangwei251003/xinghai-hub) · [网页 / 导览](https://yangwei251003.github.io/xinghai-hub/) |
@@ -177,8 +144,7 @@
 | `zhishang-youshu` | 纸上有数：剪纸结构与几何交互实验工坊，提供课程、作品保存与纸样导出。 | [源码](https://github.com/yangwei251003/zhishang-youshu) · [网页 / 导览](https://yangwei251003.github.io/zhishang-youshu/) |
 | `zhiwei-ai-learning` | 智维AI学习：多Agent学习系统与同项目历史源码检查点，提供合成案例与本地运行说明。 | [源码](https://github.com/yangwei251003/zhiwei-ai-learning) · [网页 / 导览](https://yangwei251003.github.io/zhiwei-ai-learning/) |
 | `zhiyin-lianchuang-web` | 智印联创：印刷行业协作原型、合成演示与保留历史CloudBase源检查点，真实后端需自行配置。 | [源码](https://github.com/yangwei251003/zhiyin-lianchuang-web) · [网页 / 导览](https://yangwei251003.github.io/zhiyin-lianchuang-web/) |
-| `zhiying-vite-prototype` | 职映独立Vite原型：六路由、简历编辑与本地知识库，固定演示反馈，附Pages体验。 | [源码](https://github.com/yangwei251003/zhiying-vite-prototype) · [网页 / 导览](https://yangwei251003.github.io/zhiying-vite-prototype/) |
-| `zhiying` | 职映：Next.js简历与知识库原型，静态导览可预览，真实后端按私有配置运行。 | [源码](https://github.com/yangwei251003/zhiying) · [网页 / 导览](https://yangwei251003.github.io/zhiying/) |
+| `zhiying` | 职映：Next.js简历与知识库原型，静态导览可预览，真实后端按私有配置运行。 | [源码](https://github.com/yangwei251003/zhiying) · [网页 / 导览](https://yangwei251003.github.io/zhiying/) · [交互沙盘](https://yangwei251003.github.io/zhiying/sandbox/) |
 | `zhiyou` | 知友：Electron桌面助手源码、运行说明与独立静态导览。 | [源码](https://github.com/yangwei251003/zhiyou) · [网页 / 导览](https://yangwei251003.github.io/zhiyou/) |
 
 </details>
