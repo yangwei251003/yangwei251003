@@ -49,12 +49,12 @@
 | **余烬灯塔** | MIT上游改编的中文塔防与简化微电网预算；不是工程电网仿真 | [直接游玩](https://yangwei251003.github.io/last-beacon-complete/) · [源码与归属](https://github.com/yangwei251003/last-beacon-complete) |
 | **巡点** | STM32与ESP协作巡检研究原型，硬件和实际场景验证范围另列 | [源码与复现说明](https://github.com/yangwei251003/active-inspection) |
 
-以下按用途列出 72 个公开项目仓库（2026 年 12 月 17 日核对，另有本页仓库）。同一项目的案例、工具和技能可从主仓库的独立目录进入。
+以下按用途列出 72 个公开项目仓库（2026 年 12 月 18 日核对，另有本页仓库）。同一项目的案例、工具和技能可从主仓库的独立目录进入。
 
 [浏览《造物手记》](https://yangwei251003.github.io/weichen-in-focus/#works) · [40 个职业应用](https://yangwei251003.github.io/weichen-career-lab/) · [职映交互沙盘](https://yangwei251003.github.io/zhiying/sandbox/) · [六祖文化导览](https://yangwei251003.github.io/liuzu-cloud-map/tour/) · [技能合集](https://github.com/yangwei251003/yangwei-skills)
 
 <details>
-<summary><strong>Skill、插件与适配 · 18 个仓库</strong></summary>
+<summary><strong>Skill、插件与适配 · 17 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
@@ -62,7 +62,6 @@
 | `yangwei-skills` | 七个独立技能，涵盖 CLI、REA、职映、协作、资讯和写作。 | [合集](https://github.com/yangwei251003/yangwei-skills) · [CLI](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/cli-anything-local) · [REA](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/rea-local) · [建站流程](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/zhiying-site-builder) · [开发状态机](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/zhiying-webdev) · [协作边界](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/agent-work-boundaries) · [客户资讯](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/client-intelligence-platform) · [中文修订](https://github.com/yangwei251003/yangwei-skills/tree/main/skills/plainspoken-undercurrent) |
 | `codex-computer-operator` | Codex 电脑操作入口：能力检查、状态核对与操作验证的本地 Skill。 | [源码](https://github.com/yangwei251003/codex-computer-operator) |
 | `codex-web-skill-adapters` | 面向 Codex 的 MotionSites 建站与服装交互模板适配，含 Windows 兼容性修正和上游安装示例。 | [源码](https://github.com/yangwei251003/codex-web-skill-adapters) · [网页 / 导览](https://yangwei251003.github.io/codex-web-skill-adapters/) |
-| `deepseek-harness-local-toolkit` | DeepSeek Harness本机启动、导入、诊断与模式Skill，附隔离fixture和可移植配置说明。 | [源码](https://github.com/yangwei251003/deepseek-harness-local-toolkit) · [模型兼容](https://github.com/yangwei251003/deepseek-harness-local-toolkit/tree/main/plugins/dsh-polyglot-compat) · [主题色板](https://yangwei251003.github.io/deepseek-harness-local-toolkit/skin/) |
 | `dynamic-skill-router-plugin` | Codex动态技能路由器插件：便携入口、配置示例与隐私友好的依赖检查。 | [源码](https://github.com/yangwei251003/dynamic-skill-router-plugin) |
 | `dynamic-skill-router` | 动态技能路由器：基于任务发现Skill、MCP与插件建议，附隔离示例和stdio服务。 | [源码](https://github.com/yangwei251003/dynamic-skill-router) |
 | `easyeda-local-mcp-adapter` | 嘉立创EDA专业版本地Bridge的非官方Python MCP适配器，提供隔离测试与接入说明。 | [源码](https://github.com/yangwei251003/easyeda-local-mcp-adapter) |
@@ -80,10 +79,11 @@
 </details>
 
 <details>
-<summary><strong>工具与应用 · 7 个仓库</strong></summary>
+<summary><strong>工具与应用 · 8 个仓库</strong></summary>
 
 | 项目 | 当前用途 | 入口 |
 |---|---|---|
+| `relay-order-desk` | 本地订单履约模拟器，含模拟通知与订单恢复测试。 | [源码](https://github.com/yangwei251003/relay-order-desk) |
 | `careerflow` | 职航 CareerFlow：面向所有求职者的本机工作空间，多源岗位核验、事实简历、申请与回应；公开演示为只读样例。 | [源码](https://github.com/yangwei251003/careerflow) · [网页 / 导览](https://yangwei251003.github.io/careerflow/) · [JobPilot](https://yangwei251003.github.io/careerflow/jobpilot/) |
 | `document-production-toolkit` | 文档制作工具箱：保全55份历史程序，使用合成资料重现DOCX、XLSX与Markdown子流程。 | [源码](https://github.com/yangwei251003/document-production-toolkit) · [网页 / 导览](https://yangwei251003.github.io/document-production-toolkit/) · [校园物料](https://yangwei251003.github.io/document-production-toolkit/campus/) |
 | `jianzuo-workbench` | 简作本地运营工作台：完整Web/API/模拟站/扩展源码、审批与任务队列。 | [源码](https://github.com/yangwei251003/jianzuo-workbench) · [网页 / 导览](https://yangwei251003.github.io/jianzuo-workbench/) |
